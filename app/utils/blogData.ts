@@ -1,7 +1,9 @@
+import { BLOG_POST_CONVERSION_GUIDE } from "./blogPostConversionGuide";
 import { BLOG_POSTS_FROM_SOCIAL } from "./blogPostsFromSocial";
 import type { BlogPost } from "./blogTypes";
 
 export const BLOG_POSTS: BlogPost[] = [
+  BLOG_POST_CONVERSION_GUIDE,
   ...BLOG_POSTS_FROM_SOCIAL,
   {
     slug: "como-elegir-agencia-diseno-web",
