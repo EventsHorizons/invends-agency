@@ -7,7 +7,7 @@ export const BLOG_POST_CONVERSION_GUIDE: BlogPost = {
     "Tener una página web publicada no garantiza que esté ayudando a tu empresa. Descubre cómo conectar estrategia, diseño, contenido, experiencia de usuario, rendimiento y medición para convertir tu presencia digital en una herramienta comercial.",
   category: "Diseño web",
   date: "30 Nov 2026",
-  image: "/images/blog/cinco-preguntas-antes-de-disenar-web.webp",
+  image: "/images/blog/pagina-web-que-convierte-visitantes-en-clientes.webp",
   readTime: "18 min",
   content: [
     "Una empresa puede invertir tiempo, dinero y esfuerzo en tener una página web y, aun así, sentir que algo no está funcionando. El sitio está publicado, se ve bien desde el computador, tiene fotografías, presenta los servicios y cuenta con un formulario de contacto. Sin embargo, los mensajes no llegan, los visitantes no preguntan por los productos y las oportunidades comerciales siguen apareciendo por los mismos canales de siempre.",
