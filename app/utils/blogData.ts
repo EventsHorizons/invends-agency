@@ -3,8 +3,8 @@ import { BLOG_POSTS_FROM_SOCIAL } from "./blogPostsFromSocial";
 import type { BlogPost } from "./blogTypes";
 
 export const BLOG_POSTS: BlogPost[] = [
-  BLOG_POST_CONVERSION_GUIDE,
   ...BLOG_POSTS_FROM_SOCIAL,
+  BLOG_POST_CONVERSION_GUIDE,
   {
     slug: "como-elegir-agencia-diseno-web",
     title: "Cómo elegir una agencia de diseño web sin pagar dos veces",
