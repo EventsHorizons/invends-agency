@@ -1,13 +1,1109 @@
 /* Auto-generado desde invends-social-engine/blog — no editar a mano.
- * Regenerar: node ../invends-social-engine/src/export-blogs-to-site.js
+ * Regenerar: npm run sync:blog (en invends-social-engine)
  */
 import type { BlogPost } from "./blogTypes";
 
 export const BLOG_POSTS_FROM_SOCIAL: BlogPost[] = [
   {
+    slug: "formularios-whatsapp-pierden-prospectos",
+    title: "Por qué tus formularios y botones de WhatsApp pierden prospectos",
+    excerpt: "Los fallos de fricción en el último clic: formularios eternos en móvil, botones genéricos y enlaces de WhatsApp sin contexto prellenado.",
+    category: "Marketing digital",
+    date: "13 Dic 2026",
+    image: "/images/blog/formularios-whatsapp-pierden-prospectos.webp",
+    readTime: "7 min",
+    content: ["Muchas empresas invierten meses optimizando posicionamiento, diseño y pauta, logran atraer al comprador indicado y pierden la consulta justo en el último metro: en un formulario interminable o en un botón flotante de WhatsApp mal planteado.","En la mayoría de auditorías móviles que realizamos, la fuga no ocurre porque falte tráfico, sino porque el punto de contacto exige demasiado esfuerzo antes de ofrecer claridad sobre la respuesta.","Quien navega desde el celular suele estar comparando opciones entre compromisos. Si al tocar \"Solicitar cotización\" se encuentra con fricción innecesaria, pospone el envío y rara vez regresa:"],
+    blocks: [
+          {
+                "type": "p",
+                "text": "Muchas empresas invierten meses optimizando posicionamiento, diseño y pauta, logran atraer al comprador indicado y pierden la consulta justo en el último metro: en un formulario interminable o en un botón flotante de WhatsApp mal planteado."
+          },
+          {
+                "type": "p",
+                "text": "En la mayoría de auditorías móviles que realizamos, la fuga no ocurre porque falte tráfico, sino porque el punto de contacto exige demasiado esfuerzo antes de ofrecer claridad sobre la respuesta."
+          },
+          {
+                "type": "h2",
+                "text": "Errores silenciosos en formularios móviles"
+          },
+          {
+                "type": "p",
+                "text": "Quien navega desde el celular suele estar comparando opciones entre compromisos. Si al tocar *\"Solicitar cotización\"* se encuentra con fricción innecesaria, pospone el envío y rara vez regresa:"
+          },
+          {
+                "type": "ul",
+                "items": [
+                      "**Exceso de campos iniciales:** Pedir ocho o doce datos administrativos antes de confirmar siquiera si puedes atender su requerimiento.",
+                      "**Botón genérico *\"Enviar\"*:** No aclara qué sucede después, en cuánto tiempo responde el equipo ni quién atenderá la solicitud.",
+                      "**Colisiones en pantalla de `390 px`:** Banners de cookies o íconos flotantes montados directamente encima del botón de envío o del texto principal."
+                ]
+          },
+          {
+                "type": "h2",
+                "text": "El problema del WhatsApp en blanco"
+          },
+          {
+                "type": "p",
+                "text": "Derivarlo todo a un botón de WhatsApp sin mensaje prellenado genera otro cuello de botella habitual: llega un *\"Hola, información\"* vacío. El asesor comercial tiene que interrogar desde cero qué servicio vio el usuario, desde qué ciudad escribe o qué presupuesto maneja, enfriando la charla."
+          },
+          {
+                "type": "table",
+                "rows": [
+                      [
+                            "Enfoque con fuga",
+                            "Ajuste orientado a conversión"
+                      ],
+                      [
+                            "Formulario de 10 campos obligatorios de entrada",
+                            "3 a 4 campos esenciales (nombre, contacto, servicio, necesidad breve)"
+                      ],
+                      [
+                            "Botón de WhatsApp genérico sin contexto",
+                            "Enlace `wa.me` con `text=` prellenado indicando exactamente el servicio de la página"
+                      ],
+                      [
+                            "Sin aviso de respuesta ni tratamiento de datos",
+                            "Microcopy de tiempo de respuesta + autorización clara conforme a Ley 1581"
+                      ]
+                ]
+          },
+          {
+                "type": "h2",
+                "text": "Tres ajustes aplicables esta semana"
+          },
+          {
+                "type": "ol",
+                "items": [
+                      "**Reduce la fricción inicial al mínimo útil:** Pide únicamente la información indispensable para preparar una primera respuesta seria o agendar llamada breve.",
+                      "**Contextualiza cada llamado a la acción:** Si el visitante lee tu página de migración web, el botón y el WhatsApp deben referirse específicamente a evaluación o migración, no a un genérico *\"Contáctanos\"*.",
+                      "**Cuida el cierre en dispositivo móvil:** Prueba siempre tus formularios y enlaces desde un teléfono real verificando teclado numérico en teléfonos, contraste de errores de validación y cero solapamiento de widgets flotantes."
+                ]
+          },
+          {
+                "type": "quote",
+                "text": "Atraer visitas cuesta dinero y tiempo; respetar el tiempo de quien ya decidió escribirte es la mejora de conversión más rápida disponible en cualquier sitio web."
+          }
+    ],
+  },
+  {
+    slug: "automatizacion-ia-negocio-valor-real",
+    title: "Automatización e IA en tu negocio: dónde aportan valor operativo real",
+    excerpt: "Dónde conviene aplicar automatización determinista e inteligencia artificial para ahorrar horas operativas sin romper reglas críticas del negocio.",
+    category: "Automatización",
+    date: "12 Dic 2026",
+    image: "/images/blog/automatizacion-ia-negocio-valor-real.webp",
+    readTime: "8 min",
+    content: ["Automatizar un proceso desordenado no soluciona el desorden: únicamente produce errores más rápido. Antes de conectar modelos de lenguaje o flujos de automatización a tu empresa, conviene detectar dónde pierde horas cada semana el equipo copiando datos, clasificando correos o persiguiendo notificaciones entre herramientas desconectadas.","La combinación útil no reemplaza el criterio comercial ni deja decisiones críticas al azar; ordena la captura y prepara el contexto para que las personas decidan mejor en una fracción del tiempo.","Un flujo real y confiable separa estrictamente aquello que requiere exactitud matemática o de negocio (reglas deterministas) de aquello donde un modelo de IA sí ahorra lectura y síntesis:"],
+    blocks: [
+          {
+                "type": "p",
+                "text": "Automatizar un proceso desordenado no soluciona el desorden: únicamente produce errores más rápido. Antes de conectar modelos de lenguaje o flujos de automatización a tu empresa, conviene detectar dónde pierde horas cada semana el equipo copiando datos, clasificando correos o persiguiendo notificaciones entre herramientas desconectadas."
+          },
+          {
+                "type": "p",
+                "text": "La combinación útil no reemplaza el criterio comercial ni deja decisiones críticas al azar; ordena la captura y prepara el contexto para que las personas decidan mejor en una fracción del tiempo."
+          },
+          {
+                "type": "h2",
+                "text": "Arquitectura práctica: automatización determinista + IA con criterio"
+          },
+          {
+                "type": "p",
+                "text": "Un flujo real y confiable separa estrictamente aquello que requiere exactitud matemática o de negocio (reglas deterministas) de aquello donde un modelo de IA sí ahorra lectura y síntesis:"
+          },
+          {
+                "type": "ol",
+                "items": [
+                      "**Captura estructurada:** El formulario web o webhook recibe origen UTM, servicio consultado y datos básicos validados.",
+                      "**Triaje y síntesis con IA:** El modelo clasifica intención, resume el requerimiento en tres líneas para el asesor y detecta información faltante.",
+                      "**Sincronización determinista en CRM:** Se crea o actualiza el contacto, se asigna responsable según servicio/región y se envía alerta interna con enlace directo.",
+                      "**Revisión humana en respuesta:** El comercial aprueba o ajusta un borrador útil con contexto completo antes de responder al prospecto."
+                ]
+          },
+          {
+                "type": "h2",
+                "text": "Dónde evitar IA y dónde sí genera retorno rápido"
+          },
+          {
+                "type": "table",
+                "rows": [
+                      [
+                            "Conviene evitar",
+                            "Conviene priorizar"
+                      ],
+                      [
+                            "Chatbots cerrados sin salida humana que frustran al cliente",
+                            "Clasificación y enrutamiento automático de leads entrantes"
+                      ],
+                      [
+                            "Generación automática de precios, contratos o políticas legales",
+                            "Extracción estructurada de datos desde documentos o formularios"
+                      ],
+                      [
+                            "Respuestas sin fuente verificada sobre inventarios o plazos",
+                            "Integración automática entre web, CRM, calendario y facturación"
+                      ]
+                ]
+          },
+          {
+                "type": "h2",
+                "text": "Trazabilidad antes que espectáculo"
+          },
+          {
+                "type": "p",
+                "text": "En **Invends** diseñamos flujos de automatización e IA auditables: cada ejecución deja registro de entradas, salidas y responsables. Cuando una regla financiera, contractual o de permisos entra en juego, manda lógica estricta verificada; cuando el cuello de botella es leer, resumir o clasificar volumen de solicitudes, la IA acelera al equipo sin perder control."
+          },
+          {
+                "type": "quote",
+                "text": "El valor real de automatizar no está en parecer moderno con un chat genérico, sino en devolverle horas de foco a ventas y operaciones eliminando traspasos manuales repetitivos."
+          }
+    ],
+  },
+  {
+    slug: "lanzar-mvp-sin-quemar-presupuesto",
+    title: "Cómo lanzar un Producto Mínimo Viable (MVP) sin quemar presupuesto",
+    excerpt: "Cómo recortar alcance con criterio de ingeniería para validar un producto digital en producción en semanas sin programar funciones prematuras.",
+    category: "Método",
+    date: "11 Dic 2026",
+    image: "/images/blog/lanzar-mvp-sin-quemar-presupuesto.webp",
+    readTime: "8 min",
+    content: ["El desperdicio más común al lanzar un producto digital nuevo ocurre mucho antes de conseguir el primer cliente de pago: meses enteros de ingeniería programando tableros avanzados, notificaciones secundarias y cinco integraciones sobre hipótesis que ningún usuario real ha puesto a prueba todavía.","Un Producto Mínimo Viable (MVP) bien planteado no es código improvisado ni un prototipo desechable; es una primera versión limpia y operativa del flujo principal, construida con alcance quirúrgico para validar demanda real.","La decisión más importante ocurre antes de escribir la primera línea de código: separar aquello sin lo cual el servicio no puede cobrarse ni usarse hoy, de las ideas valiosas que solo cobran sentido cuando ya hay volumen activo."],
+    blocks: [
+          {
+                "type": "p",
+                "text": "El desperdicio más común al lanzar un producto digital nuevo ocurre mucho antes de conseguir el primer cliente de pago: meses enteros de ingeniería programando tableros avanzados, notificaciones secundarias y cinco integraciones sobre hipótesis que ningún usuario real ha puesto a prueba todavía."
+          },
+          {
+                "type": "p",
+                "text": "Un **Producto Mínimo Viable (MVP)** bien planteado no es código improvisado ni un prototipo desechable; es una primera versión limpia y operativa del flujo principal, construida con alcance quirúrgico para validar demanda real."
+          },
+          {
+                "type": "h2",
+                "text": "El corte honesto entre Versión 1 y Backlog"
+          },
+          {
+                "type": "p",
+                "text": "La decisión más importante ocurre antes de escribir la primera línea de código: separar aquello sin lo cual el servicio no puede cobrarse ni usarse hoy, de las ideas valiosas que solo cobran sentido cuando ya hay volumen activo."
+          },
+          {
+                "type": "table",
+                "rows": [
+                      [
+                            "Entra en Versión 1 (V1)",
+                            "Pasa a Backlog (V2)"
+                      ],
+                      [
+                            "Flujo central completo del usuario y autenticación",
+                            "Roles secundarios o paneles complejos de permisos"
+                      ],
+                      [
+                            "Captura, reserva o cobro esencial del servicio",
+                            "Aplicaciones móviles nativas paralelas si web ya valida"
+                      ],
+                      [
+                            "Analítica básica de uso, activación y abandono",
+                            "Automatizaciones optimizadas para miles de usuarios futuros"
+                      ],
+                      [
+                            "Base de datos y arquitectura limpia lista para crecer",
+                            "Personalización visual avanzada o reportes multi-formato"
+                      ]
+                ]
+          },
+          {
+                "type": "h2",
+                "text": "Mínimo en alcance, sólido en arquitectura"
+          },
+          {
+                "type": "p",
+                "text": "Recortar funcionalidades prematuras no autoriza descuidar la base técnica. Construir la primera versión con componentes ordenados, esquema de datos claro y despliegue limpio permite iterar semana a semana sobre lo ya invertido sin tener que botar y reescribir todo al mes seis."
+          },
+          {
+                "type": "ol",
+                "items": [
+                      "**Semana inicial de flujo crítico:** Cerrar pantallas indispensables, modelo de datos y criterio concreto de validación.",
+                      "**Construcción por entregas semanales visibles:** Demos funcionales reales sobre entorno de pruebas para ajustar fricciones antes de lanzar.",
+                      "**Salida controlada a producción:** Poner el producto frente a los primeros clientes reales y decidir qué entra en la segunda etapa con datos de uso, no con suposiciones de reunión."
+                ]
+          },
+          {
+                "type": "quote",
+                "text": "Cada funcionalidad que dejas fuera de la primera versión acerca semanas la fecha en que empiezas a aprender de usuarios reales y reduce el riesgo de financiar software que nadie pidió."
+          }
+    ],
+  },
+  {
+    slug: "seo-local-empresas-servicios-ciudad",
+    title: "SEO local para empresas de servicios: cómo captar demanda en tu ciudad",
+    excerpt: "Cómo alinear Google Business Profile, páginas de servicio por ciudad, datos estructurados y reseñas reales para captar clientes locales.",
+    category: "SEO",
+    date: "10 Dic 2026",
+    image: "/images/blog/seo-local-empresas-servicios-ciudad.webp",
+    readTime: "8 min",
+    content: ["Cuando una empresa o persona busca un servicio acompañado de ciudad o zona —ya sea una clínica privada, un estudio de arquitectura, una fábrica mayorista en Bucaramanga o una consultora TI en Bogotá o Medellín— suele comparar los primeros resultados locales antes de revisar veinte páginas distintas.","Ese tráfico trae ventaja comercial directa: quien busca por ubicación ya superó la etapa de curiosidad general y está evaluando opciones concretas para contactar hoy.","Aparecer de manera estable en búsquedas geolocalizadas no depende de trucos puntuales, sino de sincronizar señales entre tu ficha local y tu sitio web propio:"],
+    blocks: [
+          {
+                "type": "p",
+                "text": "Cuando una empresa o persona busca un servicio acompañado de ciudad o zona —ya sea una clínica privada, un estudio de arquitectura, una fábrica mayorista en Bucaramanga o una consultora TI en Bogotá o Medellín— suele comparar los primeros resultados locales antes de revisar veinte páginas distintas."
+          },
+          {
+                "type": "p",
+                "text": "Ese tráfico trae ventaja comercial directa: quien busca por ubicación ya superó la etapa de curiosidad general y está evaluando opciones concretas para contactar hoy."
+          },
+          {
+                "type": "h2",
+                "text": "Los cuatro pilares de un posicionamiento local consistente"
+          },
+          {
+                "type": "p",
+                "text": "Aparecer de manera estable en búsquedas geolocalizadas no depende de trucos puntuales, sino de sincronizar señales entre tu ficha local y tu sitio web propio:"
+          },
+          {
+                "type": "table",
+                "rows": [
+                      [
+                            "Pilar",
+                            "Qué se configura",
+                            "Error frecuente"
+                      ],
+                      [
+                            "**Google Business Profile**",
+                            "Categoría principal exacta, lista real de servicios, horarios y fotos propias",
+                            "Usar categoría genérica y enlazar a portada lenta"
+                      ],
+                      [
+                            "**Páginas de servicio locales**",
+                            "URL clara por servicio clave nombrando cobertura geográfica real",
+                            "Mezclar diez servicios distintos en una sola página sin foco"
+                      ],
+                      [
+                            "**Datos estructurados (Schema)**",
+                            "Marcado `LocalBusiness` / `Service` con dirección, cobertura y contacto",
+                            "Omitir metadatos y dejar que el buscador adivine"
+                      ],
+                      [
+                            "**Coherencia NAP y reseñas**",
+                            "Mismo nombre, dirección y teléfono en todo sitio + flujo real de reseñas",
+                            "Datos inconsistentes o reseñas sin respuesta profesional"
+                      ]
+                ]
+          },
+          {
+                "type": "h2",
+                "text": "Por qué el sitio web define el cierre aunque el clic llegue por mapas"
+          },
+          {
+                "type": "p",
+                "text": "Muchos negocios optimizan su ficha en mapas, pero envían el clic hacia una página móvil que tarda en abrir, no muestra dirección ni cobertura y esconde el formulario o WhatsApp. La ficha capta la atención inicial; tu sitio web confirma que la empresa es seria y facilita la consulta."
+          },
+          {
+                "type": "ol",
+                "items": [
+                      "Incluye explícitamente en el `H1` y primer párrafo qué haces y en qué ciudad o cobertura nacional entregas.",
+                      "Agrega preguntas frecuentes concretas sobre tiempos de atención, despacho, modalidades presenciales o remotas y requisitos iniciales.",
+                      "Enlaza botones de llamada o WhatsApp prellenados con el servicio consultado para no enfriar la intención en móvil."
+                ]
+          },
+          {
+                "type": "quote",
+                "text": "En búsquedas por ciudad, la empresa que combina ficha verificada, páginas locales rápidas y claridad en la primera pantalla captura la mayoría de consultas antes de que el usuario siga bajando."
+          }
+    ],
+  },
+  {
+    slug: "identidad-verbal-diferenciacion-competencia",
+    title: "Identidad verbal: por qué tu empresa suena igual que su competencia",
+    excerpt: "Por qué un buen diseño gráfico falla si los titulares repiten frases genéricas y cómo documentar el tono y léxico comercial de tu marca.",
+    category: "Branding",
+    date: "9 Dic 2026",
+    image: "/images/blog/identidad-verbal-diferenciacion-competencia.webp",
+    readTime: "7 min",
+    content: ["Puedes invertir en dirección de arte, tipografías editoriales y fotografía propia, pero si los titulares de tu sitio web dicen exactamente lo mismo que otros diez proveedores de tu industria, el comprador termina comparando exclusivamente por precio.","A ese fenómeno le falta identidad verbal: el sistema de decisiones escritas que define qué nombras, qué prometes con evidencia y qué clichés quedan vetados en toda pieza comercial.","Existe un ejercicio directo para diagnosticar la salud verbal de cualquier página web: toma el titular y los dos primeros párrafos de tu portada, borra tu nombre y coloca el de un competidor directo. Si el texto sigue funcionando igual de bien, todavía no tienes voz propia."],
+    blocks: [
+          {
+                "type": "p",
+                "text": "Puedes invertir en dirección de arte, tipografías editoriales y fotografía propia, pero si los titulares de tu sitio web dicen exactamente lo mismo que otros diez proveedores de tu industria, el comprador termina comparando exclusivamente por precio."
+          },
+          {
+                "type": "p",
+                "text": "A ese fenómeno le falta **identidad verbal**: el sistema de decisiones escritas que define qué nombras, qué prometes con evidencia y qué clichés quedan vetados en toda pieza comercial."
+          },
+          {
+                "type": "h2",
+                "text": "La prueba del reemplazo de logotipo"
+          },
+          {
+                "type": "p",
+                "text": "Existe un ejercicio directo para diagnosticar la salud verbal de cualquier página web: toma el titular y los dos primeros párrafos de tu portada, borra tu nombre y coloca el de un competidor directo. Si el texto sigue funcionando igual de bien, todavía no tienes voz propia."
+          },
+          {
+                "type": "table",
+                "rows": [
+                      [
+                            "Lenguaje genérico de plantilla",
+                            "Identidad verbal con criterio"
+                      ],
+                      [
+                            "\"Soluciones integrales de alta calidad para tu empresa\"",
+                            "\"Migramos sitios WordPress lentos a Nuxt en 3 semanas sin perder SEO\""
+                      ],
+                      [
+                            "\"Llevamos tu marca al siguiente nivel con innovación\"",
+                            "\"Estructuramos catálogos B2B para que compras valide norma y cotice directo\""
+                      ],
+                      [
+                            "\"Un equipo multidisciplinario altamente capacitado\"",
+                            "\"Trabajas directo con arquitectura e ingeniería desde la primera llamada\""
+                      ]
+                ]
+          },
+          {
+                "type": "h2",
+                "text": "Tres pilares para documentar tu voz de marca"
+          },
+          {
+                "type": "p",
+                "text": "Documentar la identidad verbal no requiere teoría literaria, sino acuerdos operativos claros para todo redactor, diseñador y comercial:"
+          },
+          {
+                "type": "ol",
+                "items": [
+                      "**Postura y tono definidos:** Acordar si la marca habla desde precisión técnica sobria, cercanía consultiva o autoridad editorial, manteniendo coherencia desde el primer anuncio hasta la propuesta económica.",
+                      "**Léxico aprobado y lista negra de clichés:** Definir cómo nombra la empresa sus entregas (*diagnóstico técnico*, *sprint de producto*, *sistema editorial*) y prohibir muletillas vacías que desgastan credibilidad en B2B.",
+                      "**Mensajes clave por servicio antes del diseño:** Redactar el problema concreto, la objeción habitual y el resultado funcional antes de abrir Figma, para que la interfaz sostenga el argumento real en lugar de rellenar cajas de texto."
+                ]
+          },
+          {
+                "type": "h2",
+                "text": "Coherencia entre diseño, código y ventas"
+          },
+          {
+                "type": "p",
+                "text": "Cuando el equipo comercial utiliza en llamadas las mismas definiciones claras que el visitante acaba de leer en la web, la conversación arranca con confianza previa. No hay sorpresas ni promesas infladas que corregir después."
+          },
+          {
+                "type": "quote",
+                "text": "El diseño ordenado consigue que se detengan a mirar; la claridad verbal es lo que hace que confíen y escriban."
+          }
+    ],
+  },
+  {
+    slug: "web-informativa-vs-aplicacion-medida",
+    title: "Página web informativa vs aplicación web a medida: cómo elegir sin sobregasto",
+    excerpt: "Diferencias técnicas y de presupuesto entre un sitio corporativo de captación y una aplicación web con roles, base de datos y flujos propios.",
+    category: "Desarrollo web",
+    date: "8 Dic 2026",
+    image: "/images/blog/web-informativa-vs-aplicacion-medida.webp",
+    readTime: "8 min",
+    content: ["No toda compañía en crecimiento necesita programar una aplicación web compleja desde el primer trimestre, pero cuando la operación interna depende de tres archivos de Excel reenviados por correo, un sitio informativo tampoco resuelve el cuello de botella.","Distinguir ambos formatos a tiempo evita dos errores igual de costosos: pagar ingeniería de software cuando bastaba una arquitectura editorial clara, o intentar forzar formularios y plugins genéricos para simular un sistema operativo interno.","Aunque ambos viven en el navegador y comparten criterios de usabilidad y rendimiento, su propósito y arquitectura son distintos:"],
+    blocks: [
+          {
+                "type": "p",
+                "text": "No toda compañía en crecimiento necesita programar una aplicación web compleja desde el primer trimestre, pero cuando la operación interna depende de tres archivos de Excel reenviados por correo, un sitio informativo tampoco resuelve el cuello de botella."
+          },
+          {
+                "type": "p",
+                "text": "Distinguir ambos formatos a tiempo evita dos errores igual de costosos: pagar ingeniería de software cuando bastaba una arquitectura editorial clara, o intentar forzar formularios y plugins genéricos para simular un sistema operativo interno."
+          },
+          {
+                "type": "h2",
+                "text": "Qué resuelve cada formato en la práctica"
+          },
+          {
+                "type": "p",
+                "text": "Aunque ambos viven en el navegador y comparten criterios de usabilidad y rendimiento, su propósito y arquitectura son distintos:"
+          },
+          {
+                "type": "table",
+                "rows": [
+                      [
+                            "Dimensión",
+                            "Página Web Informativa",
+                            "Aplicación Web a Medida"
+                      ],
+                      [
+                            "Objetivo central",
+                            "Explicar servicios, validar confianza y captar demanda",
+                            "Ejecutar procesos operativos de negocio en línea"
+                      ],
+                      [
+                            "Usuarios y acceso",
+                            "Público general sin inicio de sesión obligatorio",
+                            "Roles diferenciados con autenticación y permisos"
+                      ],
+                      [
+                            "Manejo de datos",
+                            "Contenido editorial y envío de leads hacia CRM",
+                            "Base de datos viva con estados, historial y reglas"
+                      ],
+                      [
+                            "Ejemplos habituales",
+                            "Web corporativa, catálogo B2B, blog SEO, landing pages",
+                            "Portales de clientes, cotizadores dinámicos, reservas, SaaS"
+                      ]
+                ]
+          },
+          {
+                "type": "h2",
+                "text": "Cuatro señales de que tu empresa ya necesita aplicación web"
+          },
+          {
+                "type": "p",
+                "text": "Si en tu operación cotidiana aparecen al menos dos de estas situaciones, una página informativa tradicional ya quedó corta:"
+          },
+          {
+                "type": "ol",
+                "items": [
+                      "**Roles con vistas distintas:** Clientes, comerciales y administradores necesitan entrar con usuario propio para consultar avances o aprobar entregables.",
+                      "**Lógica de cálculo o cotización particular:** Ninguna herramienta estándar refleja exactamente tus reglas comerciales, tarifas por volumen o validaciones previas.",
+                      "**Necesidad de trazabilidad y auditoría:** Debes saber quién modificó un registro, en qué fecha cambió de estado y qué quedó pendiente.",
+                      "**Integración directa vía API:** Tu operación requiere hablar en tiempo real con facturación electrónica, inventario, pasarelas de pago o ERP."
+                ]
+          },
+          {
+                "type": "h2",
+                "text": "Cómo decidir el alcance sin sobredimensionar"
+          },
+          {
+                "type": "p",
+                "text": "Un patrón saludable en empresas de servicios es separar ambos mundos: mantener un **sitio público rápido e indexable** enfocado en adquisición y SEO, y conectar una **aplicación web modular** en subdominio (`app.` o `portal.`) únicamente con los módulos que realmente liberan horas del equipo."
+          },
+          {
+                "type": "quote",
+                "text": "Elegir bien entre sitio informativo y aplicación a medida no se trata de gastar más en tecnología, sino de construir exactamente la herramienta que destraba la etapa actual de tu negocio."
+          }
+    ],
+  },
+  {
+    slug: "web-lenta-cuesta-clientes-posicionamiento",
+    title: "Por qué una web lenta te cuesta clientes y posicionamiento orgánico",
+    excerpt: "Cómo afectan los Core Web Vitals (LCP, INP, CLS) tus campañas pagas y SEO, por qué fallan los temas pesados y cómo migrar sin perder tráfico.",
+    category: "Desarrollo web",
+    date: "7 Dic 2026",
+    image: "/images/blog/web-lenta-cuesta-clientes-posicionamiento.webp",
+    readTime: "8 min",
+    content: ["Cuando una empresa paga pauta en Google Ads o Meta Ads y lleva tráfico móvil hacia un sitio que tarda cinco o diez segundos en reaccionar, pierde presupuesto dos veces: paga el clic y pierde al visitante antes de que alcance a leer la oferta.","En la práctica cotidiana, el problema rara vez es el servidor únicamente. Suele originarse en capas acumuladas de constructores visuales, librerías heredadas, scripts de seguimiento bloqueantes e imágenes sin comprimir que ahogan el procesador de un teléfono en conexión 4G real.","Las métricas públicas de `web.dev` traducen la experiencia real del usuario en tres señales técnicas concretas:"],
+    blocks: [
+          {
+                "type": "p",
+                "text": "Cuando una empresa paga pauta en Google Ads o Meta Ads y lleva tráfico móvil hacia un sitio que tarda cinco o diez segundos en reaccionar, pierde presupuesto dos veces: paga el clic y pierde al visitante antes de que alcance a leer la oferta."
+          },
+          {
+                "type": "p",
+                "text": "En la práctica cotidiana, el problema rara vez es el servidor únicamente. Suele originarse en capas acumuladas de constructores visuales, librerías heredadas, scripts de seguimiento bloqueantes e imágenes sin comprimir que ahogan el procesador de un teléfono en conexión 4G real."
+          },
+          {
+                "type": "h2",
+                "text": "Qué mide Google realmente con Core Web Vitals"
+          },
+          {
+                "type": "p",
+                "text": "Las métricas públicas de `web.dev` traducen la experiencia real del usuario en tres señales técnicas concretas:"
+          },
+          {
+                "type": "table",
+                "rows": [
+                      [
+                            "Métrica",
+                            "Qué evalúa",
+                            "Umbral saludable (`web.dev`)"
+                      ],
+                      [
+                            "**LCP** (Largest Contentful Paint)",
+                            "Tiempo hasta pintar el bloque visual o titular principal",
+                            "`≤ 2.5 s`"
+                      ],
+                      [
+                            "**INP** (Interaction to Next Paint)",
+                            "Latencia del navegador al tocar menú, filtro o formulario",
+                            "`≤ 200 ms`"
+                      ],
+                      [
+                            "**CLS** (Cumulative Layout Shift)",
+                            "Estabilidad visual sin saltos repentinos de botones",
+                            "`≤ 0.1`"
+                      ]
+                ]
+          },
+          {
+                "type": "p",
+                "text": "Cuando un sitio supera los cuatro segundos en `LCP` o bloquea el hilo principal con megabytes de JavaScript, tanto la tasa de conversión como las señales de experiencia en buscadores se resienten al mismo tiempo."
+          },
+          {
+                "type": "h2",
+                "text": "Por qué los parches de caché no corrigen una base heredada"
+          },
+          {
+                "type": "p",
+                "text": "Instalar un plugin de caché sobre una plantilla recargada ayuda ligeramente con páginas estáticas, pero no elimina el peso real del árbol DOM ni los conflictos entre decenas de dependencias y estilos duplicados."
+          },
+          {
+                "type": "ol",
+                "items": [
+                      "**JavaScript bloqueante en `<head>`:** Impide que el navegador pinte el primer contenido visible hasta descargar scripts externos no críticos.",
+                      "**Imágenes de 500 KB a 2 MB sin WebP/AVIF:** Consumen ancho de banda móvil antes de que el usuario empiece a desplazarse.",
+                      "**Constructores apilados:** Hemos auditado sitios corporativos donde conviven varios maquetadores visuales a la vez, duplicando hojas de estilo en cada visita."
+                ]
+          },
+          {
+                "type": "h2",
+                "text": "Ruta ordenada para migrar sin perder posicionamiento"
+          },
+          {
+                "type": "p",
+                "text": "Modernizar una web heredada no significa apagar el dominio ni tirar a la basura años de enlaces orgánicos. Una migración responsable sigue tres pasos obligatorios:"
+          },
+          {
+                "type": "ul",
+                "items": [
+                      "**Inventario completo de URLs y metadatos:** Mapear cada página indexada actualmente y configurar redirecciones `301` exactas antes del lanzamiento.",
+                      "**Separación de contenido y presentación:** Pasar a componentes limpios (`Nuxt` o `Next.js`), tipografías autocargadas e imágenes redimensionadas a `WebP`.",
+                      "**Verificación técnica previa al corte:** Validar formularios, trazabilidad UTM/GA4, `sitemap.xml`, `robots.txt` y métricas Lighthouse en entorno de pruebas."
+                ]
+          },
+          {
+                "type": "quote",
+                "text": "La velocidad no es un detalle cosmético para ingenieros: es la condición mínima para que el visitante alcance a leer tu propuesta y toque tu botón de contacto."
+          }
+    ],
+  },
+  {
+    slug: "siete-indicadores-web-funciona",
+    title: "Siete indicadores concretos para saber si tu página web está funcionando",
+    excerpt: "Una lista de verificación práctica y sin métricas infladas para auditar velocidad, claridad, SEO y captura comercial en tu sitio web actual.",
+    category: "Método",
+    date: "6 Dic 2026",
+    image: "/images/blog/siete-indicadores-web-funciona.webp",
+    readTime: "8 min",
+    content: ["Evaluar el estado real de un sitio web corporativo no exige contratar decenas de tableros complejos ni inventar porcentajes optimistas. Exige revisar en móvil —como usuario real y como ingeniero— si la página cumple su propósito comercial sin fricciones evitables.","Esta lista resume siete puntos verificables que utilizamos al inicio de cada diagnóstico en Invends.","¿En cuántos segundos aparece y se vuelve legible el bloque principal desde datos móviles? Google toma `≤ 2.5 s` como referencia de buena experiencia para Largest Contentful Paint (LCP). Cuando el usuario espera 5 o 10 segundos mirando una pantalla en blanco, cierra antes de leer el titular."],
+    blocks: [
+          {
+                "type": "p",
+                "text": "Evaluar el estado real de un sitio web corporativo no exige contratar decenas de tableros complejos ni inventar porcentajes optimistas. Exige revisar en móvil —como usuario real y como ingeniero— si la página cumple su propósito comercial sin fricciones evitables."
+          },
+          {
+                "type": "p",
+                "text": "Esta lista resume siete puntos verificables que utilizamos al inicio de cada diagnóstico en **Invends**."
+          },
+          {
+                "type": "h2",
+                "text": "1. Velocidad de contenido principal en móvil (LCP)"
+          },
+          {
+                "type": "p",
+                "text": "¿En cuántos segundos aparece y se vuelve legible el bloque principal desde datos móviles? Google toma `≤ 2.5 s` como referencia de buena experiencia para Largest Contentful Paint (LCP). Cuando el usuario espera 5 o 10 segundos mirando una pantalla en blanco, cierra antes de leer el titular."
+          },
+          {
+                "type": "h2",
+                "text": "2. Bloqueo de interacción al cargar (TBT / INP)"
+          },
+          {
+                "type": "p",
+                "text": "Sitios sobrecargados de constructores visuales y scripts externos muestran el diseño aparentemente listo, pero al tocar el menú o el botón de cotización no responden de inmediato. La fluidez al tacto es parte directa de la percepción de calidad técnica."
+          },
+          {
+                "type": "h2",
+                "text": "3. Estabilidad visual sin saltos ni colisiones"
+          },
+          {
+                "type": "p",
+                "text": "En pantallas de `390 px` de ancho (móvil estándar), comprueba que los modales de cookies, botones flotantes de WhatsApp o encabezados fijos no tapen titulares ni botones principales. Un solapamiento en el primer pantallazo destruye autoridad técnica en segundos."
+          },
+          {
+                "type": "h2",
+                "text": "4. Claridad del primer pantallazo"
+          },
+          {
+                "type": "p",
+                "text": "Sin desplazarse hacia abajo, cualquier visitante nuevo debería identificar qué haces, a quién atiendes y cuál es el botón principal de avance."
+          },
+          {
+                "type": "h2",
+                "text": "5. Jerarquía semántica limpia para buscadores"
+          },
+          {
+                "type": "table",
+                "rows": [
+                      [
+                            "Elemento técnico",
+                            "Estado saludable",
+                            "Señal de deuda"
+                      ],
+                      [
+                            "Etiqueta `<h1>`",
+                            "Una sola, visible y específica del servicio",
+                            "Cero `<h1>` o múltiples titulares competidores"
+                      ],
+                      [
+                            "Meta descripción",
+                            "Clara y entre `120` y `160` caracteres",
+                            "Vacía o cortada después de `165+` caracteres"
+                      ],
+                      [
+                            "Imágenes",
+                            "Formato `WebP/AVIF` con atributo `alt` descriptivo",
+                            "Archivos pesados >200 KB sin `alt`"
+                      ]
+                ]
+          },
+          {
+                "type": "h2",
+                "text": "6. Fricción real en formularios y WhatsApp"
+          },
+          {
+                "type": "p",
+                "text": "Cuenta cuántos campos obligatorios exiges en el primer contacto. Pedir diez datos administrativos antes de iniciar conversación genera abandono innecesario. Lo mismo aplica a botones de WhatsApp sin mensaje prellenado con el servicio consultado."
+          },
+          {
+                "type": "h2",
+                "text": "7. Trazabilidad y propiedad del código"
+          },
+          {
+                "type": "p",
+                "text": "¿Sabes exactamente desde qué canal o página se generó cada consulta? ¿Tu equipo puede publicar contenidos o actualizar servicios sin que una actualización rompa toda la maquetación? Si cada cambio menor requiere apagar incendios en plugins, el problema ya es arquitectónico."
+          },
+          {
+                "type": "quote",
+                "text": "Auditar estos siete puntos sobre el navegador móvil toma menos de diez minutos y suele revelar con total claridad dónde se están escapando oportunidades que ya estás pagando por atraer."
+          }
+    ],
+  },
+  {
+    slug: "publicar-todos-dias-sin-estrategia",
+    title: "Publicar todos los días no significa tener una estrategia comercial",
+    excerpt: "Por qué el volumen diario en redes sin destino web, mensaje claro ni sistema de captura termina desgastando al equipo sin generar oportunidades.",
+    category: "Marketing digital",
+    date: "5 Dic 2026",
+    image: "/images/blog/publicar-todos-dias-sin-estrategia.webp",
+    readTime: "7 min",
+    content: ["Existe una confusión extendida en equipos comerciales y de marketing: asociar frecuencia de publicación con estrategia de crecimiento. Muchas empresas sostienen calendarios agotadores de cinco o siete piezas semanales, pero al revisar el origen de sus clientes al cierre de trimestre descubren que casi ninguno llegó por ese esfuerzo.","Publicar a diario produce visibilidad temporal; convertir esa atención en negocio requiere infraestructura, coherencia y destino claro.","Cuando el foco se queda en \"cumplir la parrilla de la semana\" aparecen síntomas fáciles de detectar:"],
+    blocks: [
+          {
+                "type": "p",
+                "text": "Existe una confusión extendida en equipos comerciales y de marketing: asociar frecuencia de publicación con estrategia de crecimiento. Muchas empresas sostienen calendarios agotadores de cinco o siete piezas semanales, pero al revisar el origen de sus clientes al cierre de trimestre descubren que casi ninguno llegó por ese esfuerzo."
+          },
+          {
+                "type": "p",
+                "text": "Publicar a diario produce visibilidad temporal; convertir esa atención en negocio requiere infraestructura, coherencia y destino claro."
+          },
+          {
+                "type": "h2",
+                "text": "Señales de contenido operativo sin estrategia"
+          },
+          {
+                "type": "p",
+                "text": "Cuando el foco se queda en *\"cumplir la parrilla de la semana\"* aparecen síntomas fáciles de detectar:"
+          },
+          {
+                "type": "ul",
+                "items": [
+                      "Piezas sobre temas desconectados de los servicios que realmente generan margen en la empresa.",
+                      "Ausencia de enlace o llamado lógico hacia una página donde el lector pueda profundizar o solicitar diagnóstico.",
+                      "Contradicción entre el discurso cercano de redes y un sitio web desactualizado, lento o poco claro.",
+                      "Medición exclusiva de métricas superficiales (alcance o \"me gusta\") sin rastrear consultas reales ni conversaciones iniciadas."
+                ]
+          },
+          {
+                "type": "h2",
+                "text": "Cómo conectar contenido con conversión sin volverse invasivo"
+          },
+          {
+                "type": "p",
+                "text": "El papel del contenido B2B —en carruseles, LinkedIn o artículos de blog— no es persuadir a la fuerza en el primer contacto. Su trabajo es **demostrar criterio técnico**, enseñar al comprador a detectar problemas que antes pasaba por alto y ofrecer un camino ordenado para quien sí quiere resolverlos."
+          },
+          {
+                "type": "ol",
+                "items": [
+                      "**Define pilares alineados con tu catálogo real:** Cada serie semanal debe responder directamente a dudas previas a contratar tus servicios principales.",
+                      "**Acompaña cada pieza visual con profundidad web:** Un carrusel despierta el diagnóstico en 30 segundos; un artículo estructurado en tu propio dominio desarrolla el cómo y captura tráfico orgánico duradero.",
+                      "**Prepara la página de aterrizaje antes de amplificar:** Si la persona hace clic en el perfil o en un anuncio y cae en una portada genérica o pesada, el esfuerzo editorial se pierde en el último paso."
+                ]
+          },
+          {
+                "type": "h2",
+                "text": "Menos ruido, más continuidad"
+          },
+          {
+                "type": "p",
+                "text": "Preferimos tres piezas bien investigadas que resuelvan objeciones reales y conecten con páginas rápidas, que treinta publicaciones de relleno fabricadas por cumplir un cronograma. Cuando contenido, diseño web e ingeniería trabajan bajo la misma dirección, cada publicación construye activos propios en lugar de depender únicamente del algoritmo del día."
+          },
+          {
+                "type": "quote",
+                "text": "La estrategia digital no se mide por cuántas imágenes subes al mes, sino por cuánta claridad construyes entre el problema del cliente y tu capacidad para resolverlo."
+          }
+    ],
+  },
+  {
+    slug: "ficha-producto-frenando-ventas",
+    title: "Por qué una ficha de producto mal estructurada frena tus ventas",
+    excerpt: "Los errores silenciosos en páginas de producto y catálogos B2B que generan dudas técnicas y abandonos antes del carrito o cotización.",
+    category: "Diseño web",
+    date: "4 Dic 2026",
+    image: "/images/blog/ficha-producto-frenando-ventas.webp",
+    readTime: "7 min",
+    content: ["En comercio electrónico y catálogos B2B, muchas empresas invierten presupuesto considerable llevando tráfico mediante anuncios directo hacia páginas de producto o fichas técnicas que no responden las objeciones mínimas del comprador.","Cuando un usuario hace clic esperando evaluar un producto o insumo y se topa con una foto genérica, dos líneas vagas y cero claridad sobre especificaciones, despacho o soporte, abandona sin importar qué tan competitivo sea el precio.","Al auditar catálogos digitales en distintos sectores —desde retail hasta manufactura industrial certificada— encontramos errores recurrentes que se repiten pantalla tras pantalla:"],
+    blocks: [
+          {
+                "type": "p",
+                "text": "En comercio electrónico y catálogos B2B, muchas empresas invierten presupuesto considerable llevando tráfico mediante anuncios directo hacia páginas de producto o fichas técnicas que no responden las objeciones mínimas del comprador."
+          },
+          {
+                "type": "p",
+                "text": "Cuando un usuario hace clic esperando evaluar un producto o insumo y se topa con una foto genérica, dos líneas vagas y cero claridad sobre especificaciones, despacho o soporte, abandona sin importar qué tan competitivo sea el precio."
+          },
+          {
+                "type": "h2",
+                "text": "Cuatro fricciones habituales en fichas comerciales"
+          },
+          {
+                "type": "p",
+                "text": "Al auditar catálogos digitales en distintos sectores —desde retail hasta manufactura industrial certificada— encontramos errores recurrentes que se repiten pantalla tras pantalla:"
+          },
+          {
+                "type": "ol",
+                "items": [
+                      "**Descripciones centradas en adjetivos, no en especificaciones:** Frases como *\"la mejor calidad del mercado\"* ocupan el espacio donde deberían aparecer dimensiones, normas técnicas, materiales, tallas o compatibilidad.",
+                      "**Imágenes sin contexto de uso ni carga progresiva:** Fotografías pesadas sin formato `WebP` que tardan en abrir desde datos móviles y omiten ángulos clave o detalles de acabado.",
+                      "**Incertidumbre sobre envío, tiempos o mínimos de compra:** El cliente no sabe si venden al detal o al por mayor, cuánto tarda la entrega en su ciudad ni qué garantía cubre el producto.",
+                      "**Canal de consulta desconectado de la referencia:** Botones de WhatsApp que abren chats en blanco donde el cliente debe copiar manualmente códigos de producto para recibir atención."
+                ]
+          },
+          {
+                "type": "h2",
+                "text": "Anatomía de una ficha que facilita la decisión"
+          },
+          {
+                "type": "p",
+                "text": "No hace falta sobrecargar la interfaz con efectos. Basta ordenar la información siguiendo exactamente el orden mental de quien compra:"
+          },
+          {
+                "type": "table",
+                "rows": [
+                      [
+                            "Bloque de ficha",
+                            "Qué resuelve en la mente del comprador"
+                      ],
+                      [
+                            "Identificador + referencia clara",
+                            "Confirma código exacto, línea y uso recomendado"
+                      ],
+                      [
+                            "Resumen técnico inmediato",
+                            "Normativas, materiales y atributos clave visibles sin abrir PDFs"
+                      ],
+                      [
+                            "Galería rápida en WebP",
+                            "Muestra detalle real del producto sin bloquear la carga móvil"
+                      ],
+                      [
+                            "Reglas de compra / entrega",
+                            "Tiempos estimados, cobertura nacional, garantía o volumen mayorista"
+                      ],
+                      [
+                            "CTA contextual",
+                            "Compra directa o cotización por WhatsApp prellenada con la referencia"
+                      ]
+                ]
+          },
+          {
+                "type": "h2",
+                "text": "El impacto en pauta y equipo comercial"
+          },
+          {
+                "type": "p",
+                "text": "Corregir la arquitectura de ficha tiene dos efectos simultáneos: aprovecha mejor el costo por clic de campañas dirigidas a producto específico y reduce el desgaste del equipo comercial respondiendo preguntas básicas repetitivas que la página ya debería haber resuelto."
+          },
+          {
+                "type": "quote",
+                "text": "Una ficha de producto bien estructurada no solo describe lo que vendes: responde por anticipado las objeciones técnicas y logísticas que separan la visita del pedido."
+          }
+    ],
+  },
+  {
+    slug: "seo-entender-intencion-cliente",
+    title: "SEO práctico: cómo entender lo que realmente busca tu cliente",
+    excerpt: "Por qué el posicionamiento orgánico falla cuando optimizas para palabras técnicas internas en lugar de mapear la intención real del comprador.",
+    category: "SEO",
+    date: "3 Dic 2026",
+    image: "/images/blog/seo-entender-intencion-cliente.webp",
+    readTime: "8 min",
+    content: ["Escribir páginas y artículos sin investigar cómo formula el problema tu comprador en Google produce un resultado habitual: tráfico irrelevante o páginas invisibles aunque el texto sea técnicamente correcto.","El SEO no empieza instalando un plugin ni repitiendo una palabra clave veinte veces. Empieza entendiendo con qué intención busca el usuario, en qué momento del proceso se encuentra y qué formato espera encontrar al hacer clic.","Las empresas suelen nombrar sus servicios desde su organigrama o desde su terminología académica. El cliente, en cambio, escribe en el buscador síntomas, necesidades o comparativas concretas."],
+    blocks: [
+          {
+                "type": "p",
+                "text": "Escribir páginas y artículos sin investigar cómo formula el problema tu comprador en Google produce un resultado habitual: tráfico irrelevante o páginas invisibles aunque el texto sea técnicamente correcto."
+          },
+          {
+                "type": "p",
+                "text": "El SEO no empieza instalando un plugin ni repitiendo una palabra clave veinte veces. Empieza entendiendo **con qué intención busca el usuario**, en qué momento del proceso se encuentra y qué formato espera encontrar al hacer clic."
+          },
+          {
+                "type": "h2",
+                "text": "La diferencia entre jerga interna e intención de búsqueda"
+          },
+          {
+                "type": "p",
+                "text": "Las empresas suelen nombrar sus servicios desde su organigrama o desde su terminología académica. El cliente, en cambio, escribe en el buscador síntomas, necesidades o comparativas concretas."
+          },
+          {
+                "type": "table",
+                "rows": [
+                      [
+                            "Cómo lo llama la empresa",
+                            "Cómo suele buscar el comprador"
+                      ],
+                      [
+                            "Solución integral de transformación 360",
+                            "Cómo migrar sitio web lento a plataforma moderna"
+                      ],
+                      [
+                            "Consultoría de arquitectura organizacional TI",
+                            "Empresa de desarrollo de software web a medida"
+                      ],
+                      [
+                            "Gestión estratégica de experiencia al usuario",
+                            "Por qué los usuarios abandonan formulario en celular"
+                      ]
+                ]
+          },
+          {
+                "type": "p",
+                "text": "Cuando alineas tus rutas, encabezados (`H1`–`H2`) y meta descripciones con el lenguaje real de demanda, dejas de competir por términos vacíos y empiezas a capturar búsquedas con intención comercial."
+          },
+          {
+                "type": "h2",
+                "text": "Tres intenciones que conviene separar por URL"
+          },
+          {
+                "type": "p",
+                "text": "Intentar responder todas las dudas del cliente dentro de una sola página genérica diluye la relevancia semántica. En arquitectura SEO práctica conviene separar claramente tres tipos de destino:"
+          },
+          {
+                "type": "ol",
+                "items": [
+                      "**Intención informativa (Blog y guías):** El usuario quiere entender un problema, comparar criterios o auditar si algo en su operación está fallando. Aquí aportan artículos profundos, listas de verificación y tablas comparativas sin presión comercial agresiva.",
+                      "**Intención comercial / comparativa (Soluciones y casos):** El visitante ya sabe qué necesita y evalúa alternativas, metodología, tiempos y casos reales desplegados.",
+                      "**Intención transaccional local o específica (Páginas de servicio y contacto):** Busca proveedor directo por especialidad, sector o ciudad, listo para solicitar cotización o diagnóstico."
+                ]
+          },
+          {
+                "type": "h2",
+                "text": "Fundamentos técnicos que acompañan al contenido"
+          },
+          {
+                "type": "p",
+                "text": "El mejor análisis semántico pierde fuerza si la base técnica estorba el rastreo y la experiencia de lectura:"
+          },
+          {
+                "type": "ul",
+                "items": [
+                      "**Una sola etiqueta `<h1>` clara por URL** que sintetice el tema principal sin ambigüedades.",
+                      "**Metadatos completos** (`title` conciso y `meta description` honesta que invite al clic en resultados).",
+                      "**Datos estructurados JSON-LD** (`Article`, `Service`, `BreadcrumbList`, `LocalBusiness` según corresponda) para entregar contexto inequívoco a buscadores.",
+                      "**Velocidad real en móvil y enlazado interno coherente** conectando guías del blog hacia la página exacta del servicio que resuelve ese problema."
+                ]
+          },
+          {
+                "type": "quote",
+                "text": "Posicionar en Google no consiste en producir volumen automático de textos sueltos, sino en responder con precisión técnica cada pregunta clave del comprador en la URL correcta."
+          }
+    ],
+  },
+  {
+    slug: "marca-sistema-decisiones",
+    title: "Tu marca no es solo un logo: es un sistema de decisiones",
+    excerpt: "Por qué un logotipo aislado no construye posicionamiento y cómo convertir tu identidad visual y verbal en un sistema coherente.",
+    category: "Branding",
+    date: "2 Dic 2026",
+    image: "/images/blog/marca-sistema-decisiones.webp",
+    readTime: "7 min",
+    content: ["Muchas empresas creen haber resuelto su marca el día que reciben un logotipo en archivo vectorizado y tres códigos de color. Meses después, su página web parece genérica, las presentaciones comerciales usan fuentes distintas cada semana y cada anuncio habla con un tono diferente.","El problema no está en la forma del símbolo. El problema es confundir un identificador gráfico con un sistema completo de marca.","Un sistema de marca útil no se queda encerrado en un PDF estático. Se traduce en componentes web reutilizables, tokens visuales consistentes y pautas editoriales claras para que cada nueva página, carrusel o propuesta comercial mantenga exactamente la misma firmeza."],
+    blocks: [
+          {
+                "type": "p",
+                "text": "Muchas empresas creen haber resuelto su marca el día que reciben un logotipo en archivo vectorizado y tres códigos de color. Meses después, su página web parece genérica, las presentaciones comerciales usan fuentes distintas cada semana y cada anuncio habla con un tono diferente."
+          },
+          {
+                "type": "p",
+                "text": "El problema no está en la forma del símbolo. El problema es confundir un identificador gráfico con un **sistema completo de marca**."
+          },
+          {
+                "type": "h2",
+                "text": "Qué ocurre cuando falta sistema detrás del logo"
+          },
+          {
+                "type": "ol",
+                "items": [
+                      "**Inconsistencia entre canales:** La propuesta escrita en el sitio web contradice o debilita el nivel percibido del diseño visual.",
+                      "**Decisiones improvisadas en cada pieza:** Cada proveedor externo reinventa proporciones, estilos fotográficos y mensajes porque no existen criterios claros documentados.",
+                      "**Dependencia absoluta del precio:** Cuando dos competidores muestran páginas intercambiables, el comprador solo compara cotizaciones por tarifa mínima."
+                ]
+          },
+          {
+                "type": "h2",
+                "text": "Los cuatro pilares de un sistema real de marca"
+          },
+          {
+                "type": "table",
+                "rows": [
+                      [
+                            "Pilar",
+                            "Qué define en la práctica",
+                            "Impacto directo en conversión"
+                      ],
+                      [
+                            "Posicionamiento",
+                            "Para quién eres la opción lógica y qué problema priorizas",
+                            "Filtra prospectos adecuados desde el primer vistazo"
+                      ],
+                      [
+                            "Sistema visual",
+                            "Retícula, tipografía, jerarquías, contraste y uso real de imagen",
+                            "Proyecta orden y consistencia en web, propuesta y producto"
+                      ],
+                      [
+                            "Identidad verbal",
+                            "Tono, léxico aprobado y argumentos sin clichés comerciales",
+                            "Explica el servicio con claridad sin requerir llamada previa"
+                      ],
+                      [
+                            "Aplicación digital",
+                            "Traslado fiel del sistema a interfaz web rápida y mantenible",
+                            "Evita que el manual termine archivado sin reflejarse en pantalla"
+                      ]
+                ]
+          },
+          {
+                "type": "h2",
+                "text": "Del manual de identidad a la pantalla real"
+          },
+          {
+                "type": "p",
+                "text": "Un sistema de marca útil no se queda encerrado en un PDF estático. Se traduce en componentes web reutilizables, tokens visuales consistentes y pautas editoriales claras para que cada nueva página, carrusel o propuesta comercial mantenga exactamente la misma firmeza."
+          },
+          {
+                "type": "quote",
+                "text": "La coherencia entre lo que prometes, cómo lo explicas y cómo se siente tu plataforma digital vale mucho más que un logotipo llamativo."
+          }
+    ],
+  },
+  {
+    slug: "cinco-preguntas-pagina-inicio",
+    title: "Las cinco preguntas que una buena página de inicio debe responder en segundos",
+    excerpt: "Qué debe resolver el primer pantallazo de tu web en menos de diez segundos para evitar que el visitante cierre sin entender qué ofreces.",
+    category: "Diseño web",
+    date: "1 Dic 2026",
+    image: "/images/blog/cinco-preguntas-pagina-inicio.webp",
+    readTime: "7 min",
+    content: ["Cuando una persona abre tu sitio web por primera vez desde el computador o el teléfono, no llega con la disposición de leer un manifiesto institucional. Llega comparando opciones entre varias pestañas abiertas, buscando confirmación rápida de que está en el lugar adecuado.","En Invends evaluamos portadas corporativas y páginas de servicios todos los días. El patrón más frecuente en webs que reciben visitas pero no generan solicitudes es simple: priorizan frases decorativas arriba y dejan las definiciones concretas escondidas después del tercer scroll o en subpáginas internas.","El titular principal (`<h1>`) debe nombrar el servicio central con palabras que utilice tu comprador habitual. Cuando una portada abre con frases abstractas como \"Transformamos tu futuro\" o \"Impulsamos tu evolución\", el visitante tiene que adivinar a qué sector perteneces."],
+    blocks: [
+          {
+                "type": "p",
+                "text": "Cuando una persona abre tu sitio web por primera vez desde el computador o el teléfono, no llega con la disposición de leer un manifiesto institucional. Llega comparando opciones entre varias pestañas abiertas, buscando confirmación rápida de que está en el lugar adecuado."
+          },
+          {
+                "type": "p",
+                "text": "En **Invends** evaluamos portadas corporativas y páginas de servicios todos los días. El patrón más frecuente en webs que reciben visitas pero no generan solicitudes es simple: priorizan frases decorativas arriba y dejan las definiciones concretas escondidas después del tercer scroll o en subpáginas internas."
+          },
+          {
+                "type": "h2",
+                "text": "1. ¿Qué hace exactamente tu empresa?"
+          },
+          {
+                "type": "p",
+                "text": "El titular principal (`<h1>`) debe nombrar el servicio central con palabras que utilice tu comprador habitual. Cuando una portada abre con frases abstractas como *\"Transformamos tu futuro\"* o *\"Impulsamos tu evolución\"*, el visitante tiene que adivinar a qué sector perteneces."
+          },
+          {
+                "type": "ul",
+                "items": [
+                      "Evita metáforas generales antes de mencionar tu oficio real.",
+                      "Nombra la categoría exacta: desarrollo de software, calzado industrial certificado, consultoría tributaria, SaaS de nómina o diseño de producto.",
+                      "Reserva el tono de marca para la forma en que explicas la solución, no para ocultar el servicio."
+                ]
+          },
+          {
+                "type": "h2",
+                "text": "2. ¿Para quién está pensado este servicio?"
+          },
+          {
+                "type": "p",
+                "text": "Un mismo servicio cambia por completo según el tamaño y urgencia del comprador. No evalúa igual un gerente de compras de manufactura que una startup en validación temprana o una clínica privada en expansión."
+          },
+          {
+                "type": "p",
+                "text": "Indicar de entrada el perfil de cliente o contexto de uso filtra curiosos y da tranquilidad al comprador correcto: siente que entiendes sus restricciones antes de iniciar una llamada."
+          },
+          {
+                "type": "h2",
+                "text": "3. ¿Qué problema concreto o fricción resuelve?"
+          },
+          {
+                "type": "p",
+                "text": "Los compradores B2B y de servicios especializados raramente buscan tecnología o diseño por capricho; buscan eliminar un cuello de botella operativo, normativo o comercial."
+          },
+          {
+                "type": "table",
+                "rows": [
+                      [
+                            "Enfoque en portada",
+                            "Ejemplo genérico",
+                            "Enfoque orientado a decisión"
+                      ],
+                      [
+                            "Promesa inicial",
+                            "Soluciones integrales a la medida",
+                            "Migración de sitios lentos sin perder tráfico ni rutas SEO"
+                      ],
+                      [
+                            "Evidencia",
+                            "Equipo altamente capacitado",
+                            "Carga móvil sub-segundo y flujo limpio hacia CRM"
+                      ],
+                      [
+                            "Siguiente paso",
+                            "Conoce más",
+                            "Solicitar diagnóstico de 15 minutos"
+                      ]
+                ]
+          },
+          {
+                "type": "h2",
+                "text": "4. ¿Por qué confiar en tu criterio antes de cotizar?"
+          },
+          {
+                "type": "p",
+                "text": "La confianza inicial no depende de logotipos rellenos ni de adjetivos autoasignados. Se construye mostrando método claro, casos reales documentados, certificaciones verificables o estándares técnicos propios (como arquitectura limpia, medición sin ruido o alcance por fases)."
+          },
+          {
+                "type": "p",
+                "text": "Incluso cuando una empresa está consolidando sus primeros casos públicos, explicar **cómo trabaja paso a paso** reduce la incertidumbre mucho más que prometer resultados irreales."
+          },
+          {
+                "type": "h2",
+                "text": "5. ¿Cuál es el siguiente paso claro ahora mismo?"
+          },
+          {
+                "type": "p",
+                "text": "Una buena página de inicio evita competir consigo misma. Si el primer pantallazo muestra cuatro botones distintos con el mismo peso visual (*Ver blog*, *Descargar brochure*, *WhatsApp*, *Explorar más*), diluye la decisión principal."
+          },
+          {
+                "type": "ol",
+                "items": [
+                      "Define una acción primaria visible sobre el pliegue móvil y desktop (por ejemplo, agendar evaluación o solicitar cotización).",
+                      "Usa microcopy específico que explique qué ocurre tras el clic (*Te respondemos en menos de 24 horas hábiles*).",
+                      "Acompaña el canal directo (WhatsApp o formulario corto) con contexto del servicio para evitar conversaciones en blanco."
+                ]
+          },
+          {
+                "type": "quote",
+                "text": "Si un visitante nuevo cierra tu página de inicio sin poder repetir en voz alta qué vendes, para quién es y cómo contratarte, todavía falta trabajo de arquitectura antes de invertir más en pauta."
+          }
+    ],
+  },
+  {
     slug: "auditoria-digital-siete-puntos-lanzamiento",
     title: "Auditoría digital en siete puntos (y cómo empezar con Invends)",
-    excerpt: "Siete preguntas honestas para evaluar tu presencia digital —y convertir el diagnóstico en un plan de acción concreto.",
+    excerpt: "Checklist de auditoría digital: presencia, valor, diseño, móvil, contacto, contenido y medición — más la oferta de lanzamiento Invends.",
     category: "Método",
     date: "9 Nov 2026",
     image: "/images/blog/auditoria-digital-siete-puntos-lanzamiento.webp",
@@ -243,7 +1339,7 @@ export const BLOG_POSTS_FROM_SOCIAL: BlogPost[] = [
   {
     slug: "publicar-diario-no-es-estrategia",
     title: "Por qué publicar todos los días no es una estrategia de contenidos",
-    excerpt: "Publicar cada día no garantiza resultados. Cómo distinguir una rutina de ruido de una estrategia de contenidos con sentido.",
+    excerpt: "Diferencia entre actividad editorial y estrategia: objetivo, audiencia, mensaje, canal y medición antes de llenar el calendario.",
     category: "Marketing digital",
     date: "8 Nov 2026",
     image: "/images/blog/publicar-diario-no-es-estrategia.webp",
@@ -451,7 +1547,7 @@ export const BLOG_POSTS_FROM_SOCIAL: BlogPost[] = [
   {
     slug: "arquitectura-informacion-conversion-mitos",
     title: "Arquitectura de información y conversión: más allá de los mitos del diseño web",
-    excerpt: "Ordenar el sitio alrededor de la decisión de quien visita: mitos del diseño web que sabotean la conversión —y cómo corregirlos.",
+    excerpt: "Cómo la arquitectura de información ordena la conversión y por qué los mitos de diseño web suelen esconder problemas de estructura.",
     category: "Diseño web",
     date: "7 Nov 2026",
     image: "/images/blog/arquitectura-informacion-conversion-mitos.webp",
@@ -663,7 +1759,7 @@ export const BLOG_POSTS_FROM_SOCIAL: BlogPost[] = [
   {
     slug: "trafico-frente-a-conversion-web",
     title: "Más visitas no son más clientes: tráfico frente a conversión",
-    excerpt: "Más visitas no bastan. Cómo leer el recorrido digital cuando el reto es conversión, no solo alcance.",
+    excerpt: "Por qué el tráfico sin claridad, confianza y CTA no convierte — y cómo alinear anuncios con la página de destino.",
     category: "Marketing digital",
     date: "6 Nov 2026",
     image: "/images/blog/trafico-frente-a-conversion-web.webp",
@@ -867,7 +1963,7 @@ export const BLOG_POSTS_FROM_SOCIAL: BlogPost[] = [
   {
     slug: "cinco-preguntas-antes-de-disenar-web",
     title: "Cinco preguntas de negocio antes de diseñar (o rediseñar) tu web",
-    excerpt: "Cinco preguntas de negocio antes de rediseñar: objetivo, público, objeciones, acción esperada y qué queda fuera.",
+    excerpt: "Planificación empresarial previa al diseño: audiencia, problema, diferenciación, acción e indicadores para no rehacer el trabajo.",
     category: "Método",
     date: "5 Nov 2026",
     image: "/images/blog/cinco-preguntas-antes-de-disenar-web.webp",
@@ -1079,7 +2175,7 @@ export const BLOG_POSTS_FROM_SOCIAL: BlogPost[] = [
   {
     slug: "cinco-senales-ux-perder-clientes",
     title: "Cinco señales de UX que hacen perder clientes en una página web",
-    excerpt: "Señales de UX que frenan el contacto en móvil y escritorio —y cómo detectarlas antes de invertir en más tráfico.",
+    excerpt: "Carga lenta, diseño no móvil, oferta confusa, sin contacto claro y look desactualizado: cómo detectar fugas de clientes en tu web.",
     category: "Diseño web",
     date: "4 Nov 2026",
     image: "/images/blog/cinco-senales-ux-perder-clientes.webp",
@@ -1291,7 +2387,7 @@ export const BLOG_POSTS_FROM_SOCIAL: BlogPost[] = [
   {
     slug: "presencia-vs-estrategia-web-invends",
     title: "Presencia digital vs estrategia: cuándo tu web deja de ser un adorno",
-    excerpt: "Cuándo tu web es solo un adorno digital y cuándo empieza a acompañar de verdad al negocio.",
+    excerpt: "Cómo distinguir una web de presencia de una web estratégica: claridad, acción y valor comercial para tu negocio.",
     category: "Agencia",
     date: "3 Nov 2026",
     image: "/images/blog/presencia-vs-estrategia-web-invends.webp",
@@ -1564,7 +2660,7 @@ export const BLOG_POSTS_FROM_SOCIAL: BlogPost[] = [
   {
     slug: "auditoria-digital-empresas",
     title: "Auditoría digital para empresas: cómo identificar oportunidades de mejora en tu presencia online",
-    excerpt: "Cómo revisar la presencia online de una empresa con criterios accionables —sin ahogarte en métricas de vanidad.",
+    excerpt: "Checklist de auditoría digital: presencia, propuesta de valor, UX, móvil, conversión, contenido y medición. Cómo priorizar mejoras.",
     category: "Método",
     date: "2 Nov 2026",
     image: "/images/blog/auditoria-digital-empresas.webp",
@@ -1717,7 +2813,7 @@ export const BLOG_POSTS_FROM_SOCIAL: BlogPost[] = [
   {
     slug: "de-publicar-a-estrategia-contenidos",
     title: "Cómo pasar de publicar en redes sociales a construir una estrategia de contenidos",
-    excerpt: "Cómo pasar de publicar en redes a un sistema de contenidos que apoye servicios, SEO y conversación.",
+    excerpt: "Objetivos, audiencias, pilares editoriales, formatos y medición: cómo pasar de publicar por publicar a una estrategia de contenidos.",
     category: "Marketing digital",
     date: "1 Nov 2026",
     image: "/images/blog/de-publicar-a-estrategia-contenidos.webp",
@@ -1842,7 +2938,7 @@ export const BLOG_POSTS_FROM_SOCIAL: BlogPost[] = [
   {
     slug: "arquitectura-informacion-web",
     title: "Arquitectura de información: cómo organizar una página web para mejorar la experiencia de usuario",
-    excerpt: "Cómo organizar páginas y menús para que quien visita encuentre lo que busca —sin que tus servicios se pisen entre sí.",
+    excerpt: "Qué es la arquitectura de información y cómo organizar inicio, servicios, confianza y contacto para mejorar la UX de tu sitio.",
     category: "Diseño web",
     date: "31 Oct 2026",
     image: "/images/blog/arquitectura-informacion-web.webp",
@@ -1971,7 +3067,7 @@ export const BLOG_POSTS_FROM_SOCIAL: BlogPost[] = [
   {
     slug: "trafico-a-conversion-recorrido",
     title: "Del tráfico a la conversión: cómo construir un recorrido digital coherente",
-    excerpt: "Del clic al contacto: cómo construir un recorrido coherente entre canal, mensaje y página.",
+    excerpt: "Tráfico, interacción y conversión: cómo alinear anuncios, landing, CTA y medición para aprovechar las visitas que ya tienes.",
     category: "Marketing digital",
     date: "30 Oct 2026",
     image: "/images/blog/trafico-a-conversion-recorrido.webp",
@@ -2096,7 +3192,7 @@ export const BLOG_POSTS_FROM_SOCIAL: BlogPost[] = [
   {
     slug: "planificar-web-antes-del-desarrollo",
     title: "Cómo planificar una página web empresarial antes de comenzar su desarrollo",
-    excerpt: "Qué conviene decidir antes de desarrollar una web empresarial: mapa, prioridades, integraciones y criterios de “listo”.",
+    excerpt: "Investigación, usuarios, propuesta de valor, objetivos, arquitectura e indicadores: cómo planificar una web empresarial antes de diseñar o programar.",
     category: "Método",
     date: "29 Oct 2026",
     image: "/images/blog/planificar-web-antes-del-desarrollo.webp",
@@ -2216,7 +3312,7 @@ export const BLOG_POSTS_FROM_SOCIAL: BlogPost[] = [
   {
     slug: "errores-ux-rendimiento-web",
     title: "Los errores de experiencia de usuario que pueden afectar el rendimiento de una página web",
-    excerpt: "Errores de experiencia y rendimiento que hacen que una web “bonita” pierda clientes —y cómo priorizar qué corregir primero.",
+    excerpt: "Propuesta de valor confusa, navegación débil y CTAs poco claros: cómo priorizar correcciones de UX en tu sitio empresarial.",
     category: "Diseño web",
     date: "28 Oct 2026",
     image: "/images/blog/errores-ux-rendimiento-web.webp",
@@ -2342,7 +3438,7 @@ export const BLOG_POSTS_FROM_SOCIAL: BlogPost[] = [
   {
     slug: "que-debe-hacer-una-pagina-web",
     title: "¿Qué debe hacer realmente una página web para aportar valor a un negocio?",
-    excerpt: "Qué puede aportar realmente una página web al negocio: claridad, confianza y un siguiente paso evidente.",
+    excerpt: "Diferencia entre presencia y estrategia digital: cómo evaluar si tu web comunica valor, organiza servicios y facilita la acción comercial.",
     category: "Diseño web",
     date: "27 Oct 2026",
     image: "/images/blog/que-debe-hacer-una-pagina-web.webp",
@@ -2491,7 +3587,7 @@ export const BLOG_POSTS_FROM_SOCIAL: BlogPost[] = [
   {
     slug: "plazo-sale-del-alcance",
     title: "El plazo sale del alcance: cómo definir una fase (y un MVP)",
-    excerpt: "Cómo definir una fase (y un MVP) sin fechas mágicas: el plazo sale del alcance acordado, no al revés.",
+    excerpt: "Cómo definir qué entra y qué queda fuera de una fase de proyecto o MVP. Criterio de alcance de Invends: el plazo sale del alcance.",
     category: "Método",
     date: "26 Oct 2026",
     image: "/images/blog/plazo-sale-del-alcance.webp",
@@ -2640,7 +3736,7 @@ export const BLOG_POSTS_FROM_SOCIAL: BlogPost[] = [
   {
     slug: "modernizar-sin-apagar",
     title: "Modernizar sin apagar el negocio: migración por fases",
-    excerpt: "Migrar y modernizar por fases sin detener la operación: diagnóstico, cortes y continuidad.",
+    excerpt: "Cómo encarar una migración o refactorización sin detener el negocio: diagnóstico, reescritura por partes y plan de corte. Enfoque Invends.",
     category: "Desarrollo web",
     date: "25 Oct 2026",
     image: "/images/blog/modernizar-sin-apagar.webp",
@@ -2798,7 +3894,7 @@ export const BLOG_POSTS_FROM_SOCIAL: BlogPost[] = [
   {
     slug: "antes-de-automatizar-mapa",
     title: "Antes de automatizar: mapa, conexión y control",
-    excerpt: "Antes de conectar herramientas: mapa del proceso, qué conviene automatizar y qué debe seguir siendo manual.",
+    excerpt: "Cómo decidir qué automatizar: mapa de tareas, conexión a sistemas existentes y control con excepciones. Criterio Invends (y rol humano en IA).",
     category: "Automatización",
     date: "24 Oct 2026",
     image: "/images/blog/antes-de-automatizar-mapa.webp",
@@ -2954,7 +4050,7 @@ export const BLOG_POSTS_FROM_SOCIAL: BlogPost[] = [
   {
     slug: "desarrollo-como-experiencia",
     title: "Que se sostenga el día que llega gente: desarrollo como experiencia",
-    excerpt: "El desarrollo como parte de la experiencia: velocidad, estados y una base que se sostenga cuando llega gente.",
+    excerpt: "Por qué rendimiento, accesibilidad y base evolutiva son parte de la experiencia digital. Criterio de desarrollo web de Invends.",
     category: "Desarrollo web",
     date: "23 Oct 2026",
     image: "/images/blog/desarrollo-como-experiencia.webp",
@@ -3100,7 +4196,7 @@ export const BLOG_POSTS_FROM_SOCIAL: BlogPost[] = [
   {
     slug: "continuidad-anuncio-pagina",
     title: "Cuando el anuncio y la página no dicen lo mismo",
-    excerpt: "Cuando el anuncio promete una cosa y la landing otra: cómo alinear mensaje, prueba y formulario.",
+    excerpt: "Por qué fallan las conversiones cuando campaña y landing no comparten mensaje. Continuidad anuncio–página–contacto según Invends.",
     category: "Marketing digital",
     date: "22 Oct 2026",
     image: "/images/blog/continuidad-anuncio-pagina.webp",
@@ -3259,7 +4355,7 @@ export const BLOG_POSTS_FROM_SOCIAL: BlogPost[] = [
   {
     slug: "auditar-pantalla-objetivo",
     title: "Si no acerca al objetivo, sobra: cómo auditar una pantalla",
-    excerpt: "Una regla simple para revisar cualquier pantalla: si no acerca al objetivo, sobra.",
+    excerpt: "Criterio práctico de Invends para evaluar jerarquía, CTAs y secciones: si no acercan al objetivo del brief, sobran.",
     category: "Diseño web",
     date: "21 Oct 2026",
     image: "/images/blog/auditar-pantalla-objetivo.webp",
@@ -3460,7 +4556,7 @@ export const BLOG_POSTS_FROM_SOCIAL: BlogPost[] = [
   {
     slug: "brief-antes-que-pixeles-guia",
     title: "Brief antes que píxeles: qué decidir antes de diseñar",
-    excerpt: "Qué decisiones de brief conviene tomar antes de diseñar: problema, audiencia, acción esperada y qué queda fuera.",
+    excerpt: "Qué debe incluir un brief antes de diseñar o desarrollar: objetivo, audiencia, restricciones y siguiente paso. Guía práctica de Invends.",
     category: "Método",
     date: "20 Oct 2026",
     image: "/images/blog/brief-antes-que-pixeles-guia.webp",
